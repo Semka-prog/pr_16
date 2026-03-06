@@ -1,0 +1,30 @@
+R_DEF: Internal format may change without notice
+local
+color app_background
+color black
+color btn_load_color
+color btn_save_color
+color input_background
+color output_background
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color text_primary
+color text_secondary
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id btnLoad
+id btnSave
+id etInput
+id tvOutput
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.Practica16
+style Theme.Practica16
+xml backup_rules
+xml data_extraction_rules
